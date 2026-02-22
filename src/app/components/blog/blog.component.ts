@@ -51,14 +51,14 @@ export class BlogComponent {
 
   // Guardamos la noticia introducida en el formulario
   guardarNoticia() {
-    // Validación: que no haya campos vacíos
+    // Obligamos a rellenar todos los campos del formulario antes de guardar la noticia
     if (this.nuevaNoticia.titulo === '' || this.nuevaNoticia.imagen === '' || 
         this.nuevaNoticia.texto === '' || this.nuevaNoticia.fecha === '') {
       alert('Todos los campos son obligatorios.');
       return;
     }
 
-    // Se añade la nueva noticia al principio de la lista para que aparezca primero
+    // Se añade la nueva noticia 
     this.listaNoticias.push({ ...this.nuevaNoticia });
 
     // Inicializamos el formulario para la siguiente noticia
