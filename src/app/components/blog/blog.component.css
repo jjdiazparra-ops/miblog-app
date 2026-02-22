@@ -5,7 +5,7 @@ h2{
     margin-bottom: 20px;
 }
 
-.blog-container {
+.contenedor {
     max-width: 800px;
     margin: 20px auto;
     font-family: Arial, sans-serif;
@@ -14,10 +14,9 @@ h2{
     gap: 30px;
 }
 
-/* Estilo del Formulario */
-.form-group {
+.miFormulario {
     display: flex;
-    flex-direction: column; /* Inputs uno debajo de otro */
+    flex-direction: column; 
     gap: 10px;
     background: #f4f4f4;
     padding: 20px;
@@ -31,25 +30,24 @@ input, textarea, button {
 }
 
 button {
-    background-color: #28a745;
+    background-color: lightcoral;
     color: white;
     cursor: pointer;
     font-weight: bold;
 }
 
 button:hover {
-    background-color: #218838;
+    background-color: lightblue;
 }
 
-/* Estilo de la Lista usando Flexbox */
 .noticias-grid {
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
 
-.noticia-card {
-    display: flex; /* Imagen a la izquierda, texto a la derecha */
+.miNoticia {
+    display: flex; 
     background: white;
     border: 1px solid #ddd;
     border-radius: 8px;
@@ -57,18 +55,22 @@ button:hover {
     box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
 }
 
-.noticia-card img {
+.miNoticia img {
     width: 200px;
     height: 150px;
     object-fit: cover;
 }
 
-.noticia-card .info {
+.miNoticia .info {
     padding: 15px;
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
 
-.noticia-card h3 { margin: 0 0 5px 0; }
-.noticia-card small { color: #666; margin-bottom: 10px; }
+.miNoticia h3 { 
+    margin: 0 0 5px 0; 
+}
+.miNoticia small { 
+    color: #666; margin-bottom: 10px; 
+}

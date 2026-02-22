@@ -1,13 +1,13 @@
 <h2>Blog Espacial</h2>
-<div class="blog-container">
+<div class="contenedor">
   
-  <!-- ÁREA 1: FORMULARIO -->
+  <!-- FORMULARIO -->
   <section class="form-section">
     <h2>Publicar Noticia</h2>
-    <div class="form-group">
-      <input type="text" [(ngModel)]="nuevaNoticia.titulo" placeholder="Título">
-      <input type="url" [(ngModel)]="nuevaNoticia.imagen" placeholder="URL de la imagen">
-      <textarea [(ngModel)]="nuevaNoticia.texto" placeholder="Cuerpo de la noticia"></textarea>
+    <div class="miFormulario">
+      <input type="text" [(ngModel)]="nuevaNoticia.titulo" placeholder="Título de la noticia">
+      <input type="url" [(ngModel)]="nuevaNoticia.imagen" placeholder="URL de la imagen de la noticia">
+      <textarea [(ngModel)]="nuevaNoticia.texto" placeholder="Contenido de la noticia"></textarea>
       <input type="date" [(ngModel)]="nuevaNoticia.fecha">
       <button (click)="guardarNoticia()">Publicar</button>
     </div>
@@ -15,13 +15,13 @@
 
   <hr>
 
-  <!-- ÁREA 2: LISTADO -->
+  <!-- NOTICIAS -->
   <section class="list-section">
     <h2>Últimas Noticias espaciales</h2>
     <div class="noticias-grid">
       <!-- Usamos ngFor para repetir el diseño por cada noticia -->
       @for (noticia of listaNoticias; track noticia.titulo) {
-        <article class="noticia-card">
+        <article class="miNoticia">
           <img [src]="noticia.imagen" alt="Imagen noticia">
           <div class="info">
             <h3>{{ noticia.titulo }}</h3>
