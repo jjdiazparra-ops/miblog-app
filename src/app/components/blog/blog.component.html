@@ -1,1 +1,35 @@
-<p>blog works!</p>
+<div class="blog-container">
+  
+  <!-- ÁREA 1: FORMULARIO -->
+  <section class="form-section">
+    <h2>Publicar Noticia</h2>
+    <div class="form-group">
+      <input type="text" [(ngModel)]="nuevaNoticia.titulo" placeholder="Título">
+      <input type="url" [(ngModel)]="nuevaNoticia.imagen" placeholder="URL de la imagen">
+      <textarea [(ngModel)]="nuevaNoticia.texto" placeholder="Cuerpo de la noticia"></textarea>
+      <input type="date" [(ngModel)]="nuevaNoticia.fecha">
+      <button (click)="guardarNoticia()">Publicar</button>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- ÁREA 2: LISTADO -->
+  <section class="list-section">
+    <h2>Últimas Noticias</h2>
+    <div class="noticias-grid">
+      <!-- Usamos ngFor para repetir el diseño por cada noticia -->
+      @for (noticia of listaNoticias; track noticia.titulo) {
+        <article class="noticia-card">
+          <img [src]="noticia.imagen" alt="Imagen noticia">
+          <div class="info">
+            <h3>{{ noticia.titulo }}</h3>
+            <small>{{ noticia.fecha }}</small>
+            <p>{{ noticia.texto }}</p>
+          </div>
+        </article>
+      }
+    </div>
+  </section>
+
+</div>

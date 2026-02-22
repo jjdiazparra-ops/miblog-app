@@ -1,0 +1,67 @@
+.blog-container {
+    max-width: 800px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Estilo del Formulario */
+.form-group {
+    display: flex;
+    flex-direction: column; /* Inputs uno debajo de otro */
+    gap: 10px;
+    background: #f4f4f4;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+input, textarea, button {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+/* Estilo de la Lista usando Flexbox */
+.noticias-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.noticia-card {
+    display: flex; /* Imagen a la izquierda, texto a la derecha */
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+.noticia-card img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.noticia-card .info {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.noticia-card h3 { margin: 0 0 5px 0; }
+.noticia-card small { color: #666; margin-bottom: 10px; }

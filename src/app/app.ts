@@ -1,10 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import { BlogComponent } from "./components/blog/blog.component";
+import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, BlogComponent],
+  imports: [ BlogComponent,FormsModule],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
