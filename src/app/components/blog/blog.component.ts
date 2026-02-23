@@ -21,28 +21,26 @@ export class BlogComponent {
   // Introducimos dos noticias de ejemplo para mostrar en el blog
   listaNoticias: Noticia[] = [
     {
-      titulo: 'Artemisa II: el regreso a la Luna se retrasa a marzo por las fugas de hidrógeno',
-      imagen: 'https://danielmarin.naukas.com/files/2026/02/AFRC2026-0017-17large.jpg',
-      texto:  `Bueno, todos sabíamos que Artemisa II se iba a retrasar por culpa de las fugas de hidrógeno. Y, 
-      efectivamente, así ha sido. El segundo cohete SLS Block 1 de la NASA realizó el 2 de febrero de 2026 la 
-      esperada prueba de carga de propelentes, denominada WDR (Wet Dress Rehearsal) en la jerga aeroespacial. 
-      Esta prueba consiste en llenar los tanques del SLS con hidrógeno y oxígeno líquidos, simulando todos los pasos de un 
-      lanzamiento real hasta los últimos 20 segundos. Un total de 987 toneladas de propelentes en la etapa central 
-      (144 toneladas de hidrógeno y 840 toneladas de oxígeno) y 12,7 toneladas en la segunda etapa ICPS.`,
-      fecha: '04-02-2026'
+      titulo: 'Un "ciclón bomba" paraliza el noreste de EEUU y obliga a cancelar miles de vuelos',
+      imagen: 'https://static.hosteltur.com/app/public/uploads/img/articles/2026/02/23/L_164011_un-ciclon-bomba-paraliza-el-noreste-de-eeuu-y-obliga-a-cancelar-miles-de-vu.jpg',
+      texto:  `La costa noreste de Estados Unidos se enfrenta esta semana a uno de los episodios invernales más severos de los últimos años. 
+      La tormenta Ernesto, calificada por los expertos meteorológicos como un "ciclón bomba" por su rápida evolución, 
+      ha cubierto de blanco estados clave como Nueva York, Nueva Jersey, Pensilvania y Massachusetts. 
+      Con acumulaciones de nieve que superan los 45 centímetros en áreas urbanas y rachas de viento huracanadas, 
+      la infraestructura de transporte ha quedado prácticamente inoperativa, afectando de manera relevante a la 
+      conectividad aérea nacional e internacional, debido a miles de vuelos cancelados. Los aeropuertos de Nueva York y el de Boston, los más afectados.`,
+      fecha: '23-02-2026'
     },
     {
-      titulo: 'SpaceX y Blue Origin: la Luna es la prioridad absoluta',
-      imagen: 'https://danielmarin.naukas.com/files/2026/02/Pad37_HLS_Low_Close_03_2338cf3a3b-580x326.png',
-      texto: `Como sabemos, el administrador interino de la NASA Sean Duffy no logró permanecer en el cargo y su 
-              'puesto ahora lo ocupa Jared Isaacman. Sin embargo, quién iba a decir que una de las pocas cosas que Duffy promovió 
-              durante su breve paso por el cargo iba a pasar a ser una prioridad para la agencia espacial estadounidense. 
-              Nos referimos, claro está, a poner por delante un alunizaje tripulado frente a otros proyectos espaciales, 
-              con el objetivo de vencer a China en esta nueva carrera lunar. Aunque más que vencer a nadie, en realidad de lo que estamos 
-              hablando es de evitar más retrasos, pues no olvidemos que cuando el programa Artemisa nació en 2019 el primer alunizaje estaba 
-              previsto para 2024, mientras que desde que China confirmó en 2023 que planea llevar a cabo su primera misión a la superficie lunar 
-              antes del fin de 2030 no se han anunciado más retrasos (lo que no significa que no termine habiéndolos).`,
-      fecha: '08-02-2026'
+      titulo: 'Abre el Parador de Ibiza, el primero de Baleares, tras 17 años y 47 M€ de inversión',
+      imagen: 'https://static.hosteltur.com/app/public/uploads/img/articles/2026/02/23/L_144603_abre-el-parador-de-ibiza-el-primero-de-baleares-tras-17-anos-y-47-m-de-inve.jpg',
+      texto: `En un acto institucional celebrado tras una primera visita a las instalaciones, Hereu ha destacado que este parador se 
+      va a convertir en una “referencia pública de calidad y de respeto por la cultura, el patrimonio y la 
+      sostenibilidad”. El Parador de Eivissa-Dalt Vila, que recibirá a sus primeros clientes a partir del próximo 10 de marzo, 
+      ha supuesto una de las excavaciones arqueológicas más importantes de los últimos años en España y la rehabilitación de 
+      patrimonio histórico de Dalt Vila, declarada como Patrimonio de la Humanidad por la UNESCO, y que ahora se podrá abrir en 
+      parte al público, destacan desde la cadena pública.`,
+      fecha: '23-02-2026'
     }
   ];
 
